@@ -1,0 +1,1 @@
+Khalid AI Android source starter. APK not compiled. Requires Android Studio + Android SDK + Gradle sync.
